@@ -13,4 +13,5 @@ With an HP9816 emulator ... display on M4, emulator on M7
 ![20251010_172204](https://github.com/user-attachments/assets/b2fc2f4d-2ba5-4a47-8ad1-5ce5a53b63c7)
 
 To do:
-- pcb design similar to raspberry vga666 (work in progress, waiting for pct ...)
+- pcb design similar to raspberrypi vga666 (work in progress, waiting for pcb ...)
+<img width="2160" height="1974" alt="3D_PCB1_2025-10-14" src="https://github.com/user-attachments/assets/c4e4cf69-4726-4b4a-9790-fa0ba2a7129d" />
